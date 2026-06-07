@@ -1,0 +1,17 @@
+{
+  "name": "primernode",
+  "version": "1.0.0",
+  "main": "datos.js",
+  "scripts": {
+    "dev": "node --watch datos.js"
+  },
+  "keywords": [],
+  "author": "jose",
+  "license": "ISC",
+  "description": "",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}
